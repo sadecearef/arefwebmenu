@@ -57,6 +57,7 @@ export default function App() {
   const t = TRANSLATIONS[lang];
 
   useEffect(() => {
+    document.documentElement.lang = lang;
     try {
       window.localStorage.setItem('aref_lang', lang);
     } catch {

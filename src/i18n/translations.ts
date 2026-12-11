@@ -51,6 +51,7 @@ export interface TranslationBundle {
   signingIn: string;
   signInPopupClosed: string;
   signInPopupBlocked: string;
+  signInUnauthorizedDomain: (domain: string) => string;
   signOut: string;
   signedInAs: string;
   yourNameLabel: string;
@@ -134,6 +135,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     signInPopupClosed: 'Giriş pəncərəsi bağlandı. Yenidən cəhd edin.',
     signInPopupBlocked:
       'Brauzer açılan pəncərəni blokladı. Zəhmət olmasa pop-up icazəsi verin və ya yeni tabda açın.',
+    signInUnauthorizedDomain: (domain) =>
+      `"${domain}" domeni Firebase Authentication Authorized Domains siyahısında əlavə edilməyib.`,
     signOut: 'Çıxış',
     signedInAs: 'Daxil oldu:',
     yourNameLabel: 'Adınız və ya Brend adı',
@@ -245,6 +248,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     signInPopupClosed: 'Giriş penceresi kapatıldı. Tekrar deneyin.',
     signInPopupBlocked:
       'Tarayıcı açılır pencereyi engelledi. Lütfen açılır pencerelere izin verin.',
+    signInUnauthorizedDomain: (domain) =>
+      `"${domain}" alan adı Firebase Authentication Authorized Domains listesine eklenmemiş.`,
     signOut: 'Çıkış',
     signedInAs: 'Giriş yapıldı:',
     yourNameLabel: 'Adınız veya Marka adı',
@@ -356,6 +361,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     signInPopupClosed: 'Sign-in window was closed. Please try again.',
     signInPopupBlocked:
       'Popup was blocked by your browser. Please allow popups and try again.',
+    signInUnauthorizedDomain: (domain) =>
+      `Domain "${domain}" is not listed in Firebase Authentication Authorized Domains.`,
     signOut: 'Sign Out',
     signedInAs: 'Signed in as:',
     yourNameLabel: 'Your Name or Brand Name',
@@ -467,6 +474,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     signInPopupClosed: 'Окно входа было закрыто. Попробуйте ещё раз.',
     signInPopupBlocked:
       'Браузер заблокировал всплывающее окно. Разрешите всплывающие окна и повторите попытку.',
+    signInUnauthorizedDomain: (domain) =>
+      `Домен "${domain}" не добавлен в Firebase Authentication Authorized Domains.`,
     signOut: 'Выйти',
     signedInAs: 'Вы вошли как:',
     yourNameLabel: 'Ваше имя или бренд',

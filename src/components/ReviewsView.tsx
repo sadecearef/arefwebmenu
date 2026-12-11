@@ -189,10 +189,15 @@ export const ReviewsView: React.FC<ReviewsViewProps> = ({
           type: 'error',
           text: t.signInPopupBlocked,
         });
+      } else if (code === 'auth/unauthorized-domain') {
+        setFeedbackMsg({
+          type: 'error',
+          text: t.signInUnauthorizedDomain(window.location.hostname),
+        });
       } else {
         setFeedbackMsg({
           type: 'error',
-          text: t.reviewErrorGeneric,
+          text: code ? `${t.reviewErrorGeneric} (${code})` : t.reviewErrorGeneric,
         });
       }
     } finally {
