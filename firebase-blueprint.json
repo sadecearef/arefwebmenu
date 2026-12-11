@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "Review": {
+      "title": "Review",
+      "description": "Customer review submitted for AREF Web Menu or its Barber portfolio websites.",
+      "type": "object",
+      "properties": {
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "authorAvatar": {
+          "type": "string",
+          "maxLength": 45000,
+          "description": "Optional compressed logo/avatar data URI (128x128) or HTTPS image URL"
+        },
+        "rating": {
+          "type": "number",
+          "description": "Integer star rating from 1 to 5"
+        },
+        "projectDomain": {
+          "type": "string",
+          "enum": [
+            "barberwebmenu.vercel.app",
+            "barberwebmenu2.vercel.app",
+            "arefwebmenu"
+          ]
+        },
+        "comment": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 500
+        },
+        "language": {
+          "type": "string",
+          "enum": ["az", "tr", "en", "ru"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["published"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorUid",
+        "authorName",
+        "rating",
+        "projectDomain",
+        "comment",
+        "language",
+        "status",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Customer reviews for AREF Web Menu and Barber portfolio websites. Published reviews are publicly readable; verified users can create and delete their own reviews."
+    }
+  }
+}

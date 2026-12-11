@@ -1,0 +1,106 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'arefvozz@gmail.com';
+    }
+
+    function isValidAvatar(data) {
+      return !('authorAvatar' in data) || (
+        data.authorAvatar is string
+        && data.authorAvatar.size() <= 45000
+        && (
+          data.authorAvatar.matches('^data:image/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$')
+          || data.authorAvatar.matches('^https://.*')
+        )
+      );
+    }
+
+    function isValidReview(data) {
+      return data.keys().hasAll([
+          'authorUid',
+          'authorName',
+          'rating',
+          'projectDomain',
+          'comment',
+          'language',
+          'status',
+          'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'authorUid',
+          'authorName',
+          'authorAvatar',
+          'rating',
+          'projectDomain',
+          'comment',
+          'language',
+          'status',
+          'createdAt'
+        ])
+        && isValidId(data.authorUid)
+        && data.authorName is string
+        && data.authorName.size() >= 2
+        && data.authorName.size() <= 80
+        && isValidAvatar(data)
+        && data.rating is int
+        && data.rating >= 1
+        && data.rating <= 5
+        && data.projectDomain is string
+        && data.projectDomain in ['barberwebmenu.vercel.app', 'barberwebmenu2.vercel.app', 'arefwebmenu']
+        && data.comment is string
+        && data.comment.size() >= 3
+        && data.comment.size() <= 500
+        && data.language is string
+        && data.language in ['az', 'tr', 'en', 'ru']
+        && data.status is string
+        && data.status == 'published'
+        && data.createdAt is timestamp;
+    }
+
+    match /reviews/{reviewId} {
+      allow get: if isValidId(reviewId) && existing().status == 'published';
+      allow list: if existing().status == 'published';
+
+      allow create: if isSignedIn()
+        && isVerifiedUser()
+        && isValidId(reviewId)
+        && isValidReview(incoming())
+        && incoming().authorUid == request.auth.uid
+        && incoming().createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isSignedIn()
+        && isVerifiedUser()
+        && isValidId(reviewId)
+        && (existing().authorUid == request.auth.uid || isAdmin());
+    }
+  }
+}

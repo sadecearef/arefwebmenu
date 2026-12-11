@@ -1,0 +1,6 @@
+{
+  "name": "AREF Web Menu",
+  "description": "Digital experiences, crafted for your brand. Curated showcase of barber, sushi, restaurant, and fitness website designs by AREF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
