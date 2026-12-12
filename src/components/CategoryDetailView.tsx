@@ -124,7 +124,7 @@ export const CategoryDetailView: React.FC<CategoryDetailViewProps> = ({
         {category.projects.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {category.projects.map((project) => {
-              const pCopy = t.barberProjects[project.id] ?? {
+              const pCopy = t.projectCopy[project.id] ?? {
                 title: project.title,
                 description: project.description,
                 highlights: project.highlights,

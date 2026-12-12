@@ -30,6 +30,8 @@
           "enum": [
             "barberwebmenu.vercel.app",
             "barberwebmenu2.vercel.app",
+            "rockrollsushi-az.surge.sh",
+            "japonikasushi-az.vercel.app",
             "arefwebmenu"
           ]
         },

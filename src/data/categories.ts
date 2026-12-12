@@ -91,7 +91,28 @@ export const CATEGORIES: CategoryItem[] = [
       sw: 360,
       sh: 154,
     },
-    projects: [],
+    projects: [
+      {
+        id: 'sushi-1',
+        title: 'Rock & Roll Sushi — Edition 01',
+        domain: 'rockrollsushi-az.surge.sh',
+        url: 'https://rockrollsushi-az.surge.sh',
+        edition: '01',
+        description:
+          'Modern sushi digital menu featuring curated signature rolls, combo sets, and fast mobile browsing.',
+        highlights: ['Interactive Roll Menu', 'Mobile-First Speed', 'Quick Order Flow'],
+      },
+      {
+        id: 'sushi-2',
+        title: 'Japonika Sushi — Edition 02',
+        domain: 'japonikasushi-az.vercel.app',
+        url: 'https://japonikasushi-az.vercel.app',
+        edition: '02',
+        description:
+          'Refined Japanese sushi restaurant showcase crafted with editorial dish presentation, transparent pricing, and responsive navigation.',
+        highlights: ['Japanese Aesthetic', 'Curated Menu Sets', 'Responsive Layout'],
+      },
+    ],
   },
   {
     id: 'restaurant',

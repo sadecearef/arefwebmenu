@@ -49,7 +49,12 @@ interface ReviewDoc {
   authorName: string;
   authorAvatar?: string;
   rating: number;
-  projectDomain: 'barberwebmenu.vercel.app' | 'barberwebmenu2.vercel.app' | 'arefwebmenu';
+  projectDomain:
+    | 'barberwebmenu.vercel.app'
+    | 'barberwebmenu2.vercel.app'
+    | 'rockrollsushi-az.surge.sh'
+    | 'japonikasushi-az.vercel.app'
+    | 'arefwebmenu';
   comment: string;
   language: LanguageCode;
   status: 'published';
@@ -67,6 +72,8 @@ const PROJECT_OPTIONS = [
   'arefwebmenu',
   'barberwebmenu.vercel.app',
   'barberwebmenu2.vercel.app',
+  'rockrollsushi-az.surge.sh',
+  'japonikasushi-az.vercel.app',
 ] as const;
 
 export const ReviewsView: React.FC<ReviewsViewProps> = ({
@@ -131,7 +138,9 @@ export const ReviewsView: React.FC<ReviewsViewProps> = ({
           rating: Number(data.rating ?? 5),
           projectDomain:
             data.projectDomain === 'barberwebmenu.vercel.app' ||
-            data.projectDomain === 'barberwebmenu2.vercel.app'
+            data.projectDomain === 'barberwebmenu2.vercel.app' ||
+            data.projectDomain === 'rockrollsushi-az.surge.sh' ||
+            data.projectDomain === 'japonikasushi-az.vercel.app'
               ? data.projectDomain
               : 'arefwebmenu',
           comment: String(data.comment ?? ''),
@@ -518,6 +527,12 @@ export const ReviewsView: React.FC<ReviewsViewProps> = ({
                     </option>
                     <option value="barberwebmenu2.vercel.app">
                       barberwebmenu2.vercel.app
+                    </option>
+                    <option value="rockrollsushi-az.surge.sh">
+                      rockrollsushi-az.surge.sh
+                    </option>
+                    <option value="japonikasushi-az.vercel.app">
+                      japonikasushi-az.vercel.app
                     </option>
                   </select>
                 </div>

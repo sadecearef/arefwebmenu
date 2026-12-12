@@ -85,7 +85,7 @@ export interface TranslationBundle {
       tagline: string;
     }
   >;
-  barberProjects: Record<
+  projectCopy: Record<
     string,
     {
       title: string;
@@ -125,7 +125,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     allCategories: 'Bütün Kateqoriyalar',
     reviewsTitle: 'Müştəri Rəyləri',
     reviewsSubtitle:
-      'AREF Web Menu və bərbər saytları haqqında real müştəri fikirləri.',
+      'AREF Web Menu və hazırladığımız veb-saytlar haqqında real müştəri fikirləri.',
     reviewsCount: (count) => `${count} Rəy`,
     writeReviewHeading: 'Rəy Yaz',
     signInToReviewHint:
@@ -173,7 +173,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Suşi',
         subtitleLine1: 'Müasir Suşi',
         subtitleLine2: 'Restoran Saytları',
-        tagline: 'Bu bölmə hazırda boşdur.',
+        tagline:
+          'Suşi restoranları üçün hazırlanmış rəqəmsal menyu və müasir veb-sayt nümunələri.',
       },
       restaurant: {
         title: 'Restoran',
@@ -194,7 +195,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         tagline: 'Bu bölmə hazırda boşdur.',
       },
     },
-    barberProjects: {
+    projectCopy: {
       'barber-1': {
         title: 'Bərbər Veb Menyu — Versiya 01',
         description:
@@ -206,6 +207,18 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Tünd lüks estetika, zərif tipoqrafiya və müştərilər üçün rahat xidmət təqdimatı ilə bərbər saytı.',
         highlights: ['Lüks Dizayn', 'Xidmət Kateqoriyaları', 'Canlı Struktur'],
+      },
+      'sushi-1': {
+        title: 'Rock & Roll Sushi — Versiya 01',
+        description:
+          'Xüsusi rollar, kombo setlər və sürətli mobil sifariş axını ilə hazırlanmış müasir suşi veb-menyusu.',
+        highlights: ['İnteraktiv Menyu', 'Mobil Uyğunluq', 'Sürətli Sifariş'],
+      },
+      'sushi-2': {
+        title: 'Japonika Sushi — Versiya 02',
+        description:
+          'Yapon mətbəxi estetikası, səliqəli qiymət təqdimatı və rahat mobil naviqasiyalı suşi restoranı saytı.',
+        highlights: ['Yapon Estetikası', 'Set Kateqoriyaları', 'Canlı Struktur'],
       },
     },
   },
@@ -238,7 +251,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     allCategories: 'Tüm Kategoriler',
     reviewsTitle: 'Müşteri Yorumları',
     reviewsSubtitle:
-      'AREF Web Menu ve berber web siteleri hakkında gerçek müşteri yorumları.',
+      'AREF Web Menu ve tasarladığımız web siteleri hakkında gerçek müşteri yorumları.',
     reviewsCount: (count) => `${count} Yorum`,
     writeReviewHeading: 'Yorum Yaz',
     signInToReviewHint:
@@ -286,7 +299,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Suşi',
         subtitleLine1: 'Modern Suşi',
         subtitleLine2: 'Restoran Siteleri',
-        tagline: 'Bu bölüm şimdilik boştur.',
+        tagline:
+          'Suşi restoranları için hazırlanmış dijital menüler ve modern web sitesi örnekleri.',
       },
       restaurant: {
         title: 'Restoran',
@@ -307,7 +321,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         tagline: 'Bu bölüm şimdilik boştur.',
       },
     },
-    barberProjects: {
+    projectCopy: {
       'barber-1': {
         title: 'Berber Web Menü — Sürüm 01',
         description:
@@ -319,6 +333,18 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Karanlık lüks estetik, rafine tipografi ve müşteriler için akıcı hizmet sunumu sunan berber web sitesi.',
         highlights: ['Lüks Tasarım', 'Hizmet Katmanları', 'Responsive Yapı'],
+      },
+      'sushi-1': {
+        title: 'Rock & Roll Sushi — Sürüm 01',
+        description:
+          'Özel roller, set menüler ve hızlı mobil sipariş deneyimi için tasarlanmış modern suşi web menüsü.',
+        highlights: ['İnteraktif Menü', 'Mobil Uyumlu', 'Hızlı Sipariş'],
+      },
+      'sushi-2': {
+        title: 'Japonika Sushi — Sürüm 02',
+        description:
+          'Japon mutfağı estetiği, şeffaf fiyat sunumu ve akıcı mobil gezinme deneyimi sunan suşi restoranı sitesi.',
+        highlights: ['Japon Estetiği', 'Özel Setler', 'Responsive Yapı'],
       },
     },
   },
@@ -344,14 +370,14 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     mobileLabel: 'Mobile',
     openSite: 'Open Site',
     closePreview: 'Close preview',
-    vercelLive: 'Vercel Live',
+    vercelLive: 'Live Website',
     emptyCategoryTitle: (title) => `${title} Section`,
     emptyCategoryBody: 'This section is currently empty.',
     viewBarberWebsites: 'View Barber Websites',
     allCategories: 'All Categories',
     reviewsTitle: 'Customer Reviews',
     reviewsSubtitle:
-      'Verified client feedback on AREF Web Menu and Barber websites.',
+      'Verified client feedback on AREF Web Menu and our portfolio websites.',
     reviewsCount: (count) => `${count} Reviews`,
     writeReviewHeading: 'Write a Review',
     signInToReviewHint:
@@ -399,7 +425,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Sushi',
         subtitleLine1: 'Modern Sushi',
         subtitleLine2: 'Restaurant Sites',
-        tagline: 'This section is currently empty.',
+        tagline:
+          'Minimalist Japanese dining menus and modern sushi restaurant web experiences.',
       },
       restaurant: {
         title: 'Restaurant',
@@ -420,7 +447,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         tagline: 'This section is currently empty.',
       },
     },
-    barberProjects: {
+    projectCopy: {
       'barber-1': {
         title: 'Barber Web Menu — Edition 01',
         description:
@@ -432,6 +459,18 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Bold dark-luxury barbershop experience crafted with elevated typography and curated service tiers.',
         highlights: ['Dark Editorial Aesthetic', 'Curated Tiers', 'Responsive Layout'],
+      },
+      'sushi-1': {
+        title: 'Rock & Roll Sushi — Edition 01',
+        description:
+          'Modern sushi digital menu featuring curated signature rolls, combo sets, and fast mobile browsing.',
+        highlights: ['Interactive Roll Menu', 'Mobile-First Speed', 'Quick Order Flow'],
+      },
+      'sushi-2': {
+        title: 'Japonika Sushi — Edition 02',
+        description:
+          'Refined Japanese sushi restaurant showcase crafted with editorial dish presentation and transparent pricing.',
+        highlights: ['Japanese Aesthetic', 'Curated Menu Sets', 'Responsive Layout'],
       },
     },
   },
@@ -464,7 +503,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     allCategories: 'Все категории',
     reviewsTitle: 'Отзывы клиентов',
     reviewsSubtitle:
-      'Реальные отзывы клиентов о AREF Web Menu и сайтах для барбершопов.',
+      'Реальные отзывы клиентов о AREF Web Menu и наших веб-проектах.',
     reviewsCount: (count) => `${count} Отзывов`,
     writeReviewHeading: 'Оставить отзыв',
     signInToReviewHint:
@@ -512,7 +551,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Суши',
         subtitleLine1: 'Современные сайты',
         subtitleLine2: 'суши-ресторанов',
-        tagline: 'Этот раздел пока пуст.',
+        tagline:
+          'Цифровые меню и современные веб-сайты для суши-ресторанов.',
       },
       restaurant: {
         title: 'Ресторан',
@@ -533,7 +573,7 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         tagline: 'Этот раздел пока пуст.',
       },
     },
-    barberProjects: {
+    projectCopy: {
       'barber-1': {
         title: 'Barber Web Menu — Версия 01',
         description:
@@ -545,6 +585,18 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Тёмный премиальный стиль, выразительная типографика и удобная структура услуг для барбершопа.',
         highlights: ['Тёмный стиль', 'Тарифы услуг', 'Адаптивность'],
+      },
+      'sushi-1': {
+        title: 'Rock & Roll Sushi — Версия 01',
+        description:
+          'Современное цифровое меню для суши-бара с авторскими роллами, сетами и удобной мобильной навигацией.',
+        highlights: ['Интерактивное меню', 'Мобильная скорость', 'Быстрый заказ'],
+      },
+      'sushi-2': {
+        title: 'Japonika Sushi — Версия 02',
+        description:
+          'Стильный сайт суши-ресторана с элегантной подачей блюд, прозрачными ценами и адаптивной структурой.',
+        highlights: ['Японская эстетика', 'Авторские сеты', 'Адаптивность'],
       },
     },
   },

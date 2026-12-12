@@ -73,7 +73,13 @@ service cloud.firestore {
         && data.rating >= 1
         && data.rating <= 5
         && data.projectDomain is string
-        && data.projectDomain in ['barberwebmenu.vercel.app', 'barberwebmenu2.vercel.app', 'arefwebmenu']
+        && data.projectDomain in [
+          'barberwebmenu.vercel.app',
+          'barberwebmenu2.vercel.app',
+          'rockrollsushi-az.surge.sh',
+          'japonikasushi-az.vercel.app',
+          'arefwebmenu'
+        ]
         && data.comment is string
         && data.comment.size() >= 3
         && data.comment.size() <= 500
