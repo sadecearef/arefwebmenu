@@ -180,7 +180,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Restoran',
         subtitleLine1: 'Zərif Restoran',
         subtitleLine2: 'Veb Saytları',
-        tagline: 'Bu bölmə hazırda boşdur.',
+        tagline:
+          'Restoranlar üçün hazırlanmış zərif rəqəmsal menyu və müasir veb-sayt nümunələri.',
       },
       fitness: {
         title: 'Fitnes',
@@ -219,6 +220,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Yapon mətbəxi estetikası, səliqəli qiymət təqdimatı və rahat mobil naviqasiyalı suşi restoranı saytı.',
         highlights: ['Yapon Estetikası', 'Set Kateqoriyaları', 'Canlı Struktur'],
+      },
+      'restaurant-1': {
+        title: 'Restoran Veb Menyu — Versiya 01',
+        description:
+          'Zərif yemək təqdimatı, şəffaf qiymətlər və sürətli mobil istifadə üçün hazırlanmış müasir restoran veb-menyusu.',
+        highlights: ['İnteraktiv Menyu', 'Mobil Uyğunluq', 'Zərif Dizayn'],
       },
     },
   },
@@ -306,7 +313,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Restoran',
         subtitleLine1: 'Şık Restoran',
         subtitleLine2: 'Web Siteleri',
-        tagline: 'Bu bölüm şimdilik boştur.',
+        tagline:
+          'Restoranlar için hazırlanmış şık dijital menüler ve modern web sitesi örnekleri.',
       },
       fitness: {
         title: 'Fitness',
@@ -346,6 +354,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
           'Japon mutfağı estetiği, şeffaf fiyat sunumu ve akıcı mobil gezinme deneyimi sunan suşi restoranı sitesi.',
         highlights: ['Japon Estetiği', 'Özel Setler', 'Responsive Yapı'],
       },
+      'restaurant-1': {
+        title: 'Restoran Web Menü — Sürüm 01',
+        description:
+          'Seçkin menü kategorileri, şeffaf fiyatlandırma ve akıcı mobil deneyim sunan modern restoran web menüsü.',
+        highlights: ['İnteraktif Menü', 'Mobil Uyumlu', 'Şık Tasarım'],
+      },
     },
   },
   en: {
@@ -362,7 +376,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     contactHeading: 'Contact',
     whatsappContactLabel: 'WhatsApp',
     backToMenu: 'Back to Menu',
-    liveWebsitesLabel: (count) => `0${count} Live Websites`,
+    liveWebsitesLabel: (count) =>
+      count === 1 ? '01 Live Website' : `0${count} Live Websites`,
     visitWebsite: 'Visit Website',
     preview: 'Preview',
     livePreviewLabel: 'Live Preview',
@@ -432,7 +447,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Restaurant',
         subtitleLine1: 'Elegant Restaurant',
         subtitleLine2: 'Websites',
-        tagline: 'This section is currently empty.',
+        tagline:
+          'Fine-dining digital menus and elegant restaurant web experiences.',
       },
       fitness: {
         title: 'Fitness',
@@ -472,6 +488,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
           'Refined Japanese sushi restaurant showcase crafted with editorial dish presentation and transparent pricing.',
         highlights: ['Japanese Aesthetic', 'Curated Menu Sets', 'Responsive Layout'],
       },
+      'restaurant-1': {
+        title: 'Restaurant Web Menu — Edition 01',
+        description:
+          'Refined restaurant digital menu featuring curated dining courses, clear pricing, and mobile-first speed.',
+        highlights: ['Interactive Menu', 'Mobile-First Speed', 'Elegant Design'],
+      },
     },
   },
   ru: {
@@ -488,7 +510,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
     contactHeading: 'Контакты',
     whatsappContactLabel: 'WhatsApp',
     backToMenu: 'Назад в меню',
-    liveWebsitesLabel: (count) => `0${count} Сайта онлайн`,
+    liveWebsitesLabel: (count) =>
+      count === 1 ? '01 Сайт онлайн' : `0${count} Сайта онлайн`,
     visitWebsite: 'Открыть сайт',
     preview: 'Предпросмотр',
     livePreviewLabel: 'Предпросмотр',
@@ -558,7 +581,8 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         title: 'Ресторан',
         subtitleLine1: 'Элегантные сайты',
         subtitleLine2: 'для ресторанов',
-        tagline: 'Этот раздел пока пуст.',
+        tagline:
+          'Элегантные цифровые меню и современные веб-сайты для ресторанов.',
       },
       fitness: {
         title: 'Фитнес',
@@ -597,6 +621,12 @@ export const TRANSLATIONS: Record<LanguageCode, TranslationBundle> = {
         description:
           'Стильный сайт суши-ресторана с элегантной подачей блюд, прозрачными ценами и адаптивной структурой.',
         highlights: ['Японская эстетика', 'Авторские сеты', 'Адаптивность'],
+      },
+      'restaurant-1': {
+        title: 'Restaurant Web Menu — Версия 01',
+        description:
+          'Элегантное цифровое меню для ресторана с продуманной подачей блюд, прозрачными ценами и мобильной адаптацией.',
+        highlights: ['Интерактивное меню', 'Мобильная скорость', 'Элегантный стиль'],
       },
     },
   },

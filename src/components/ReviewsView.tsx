@@ -54,6 +54,7 @@ interface ReviewDoc {
     | 'barberwebmenu2.vercel.app'
     | 'rockrollsushi-az.surge.sh'
     | 'japonikasushi-az.vercel.app'
+    | 'restaurantwebmenu.vercel.app'
     | 'arefwebmenu';
   comment: string;
   language: LanguageCode;
@@ -74,6 +75,7 @@ const PROJECT_OPTIONS = [
   'barberwebmenu2.vercel.app',
   'rockrollsushi-az.surge.sh',
   'japonikasushi-az.vercel.app',
+  'restaurantwebmenu.vercel.app',
 ] as const;
 
 export const ReviewsView: React.FC<ReviewsViewProps> = ({
@@ -140,7 +142,8 @@ export const ReviewsView: React.FC<ReviewsViewProps> = ({
             data.projectDomain === 'barberwebmenu.vercel.app' ||
             data.projectDomain === 'barberwebmenu2.vercel.app' ||
             data.projectDomain === 'rockrollsushi-az.surge.sh' ||
-            data.projectDomain === 'japonikasushi-az.vercel.app'
+            data.projectDomain === 'japonikasushi-az.vercel.app' ||
+            data.projectDomain === 'restaurantwebmenu.vercel.app'
               ? data.projectDomain
               : 'arefwebmenu',
           comment: String(data.comment ?? ''),
@@ -533,6 +536,9 @@ export const ReviewsView: React.FC<ReviewsViewProps> = ({
                     </option>
                     <option value="japonikasushi-az.vercel.app">
                       japonikasushi-az.vercel.app
+                    </option>
+                    <option value="restaurantwebmenu.vercel.app">
+                      restaurantwebmenu.vercel.app
                     </option>
                   </select>
                 </div>

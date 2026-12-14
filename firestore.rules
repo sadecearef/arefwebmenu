@@ -78,6 +78,7 @@ service cloud.firestore {
           'barberwebmenu2.vercel.app',
           'rockrollsushi-az.surge.sh',
           'japonikasushi-az.vercel.app',
+          'restaurantwebmenu.vercel.app',
           'arefwebmenu'
         ]
         && data.comment is string

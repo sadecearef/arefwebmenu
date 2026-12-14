@@ -127,7 +127,18 @@ export const CATEGORIES: CategoryItem[] = [
       sw: 355,
       sh: 154,
     },
-    projects: [],
+    projects: [
+      {
+        id: 'restaurant-1',
+        title: 'Restaurant Web Menu — Edition 01',
+        domain: 'restaurantwebmenu.vercel.app',
+        url: 'https://restaurantwebmenu.vercel.app',
+        edition: '01',
+        description:
+          'Refined restaurant digital menu featuring curated dining courses, clear pricing, and seamless table reservation flow.',
+        highlights: ['Interactive Menu', 'Mobile-First Speed', 'Elegant Showcase'],
+      },
+    ],
   },
   {
     id: 'fitness',
